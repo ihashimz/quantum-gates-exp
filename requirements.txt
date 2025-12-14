@@ -1,0 +1,25 @@
+# Quantum Computing Presentation Notebook Requirements
+# Install with: pip install -r requirements_notebook.txt
+
+# Core quantum computing
+qiskit>=0.45.0
+qiskit-aer>=0.13.0
+
+# Scientific computing and visualization
+numpy>=1.21.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=6.4.0
+
+# Optional: Enhanced plotting
+plotly>=5.0.0
+ipywidgets>=7.0.0
+
+# For LaTeX rendering (optional)
+# Uncomment if you want better math rendering
+# dvipng
+# ghostscript
